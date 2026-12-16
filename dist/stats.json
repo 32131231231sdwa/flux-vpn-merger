@@ -1,11 +1,11 @@
 {
-    "last_updated": "2026-12-16 16:45:00 UTC",
+    "last_updated": "2026-12-16 23:47:08 UTC",
     "total_nodes": 2500,
     "protocols": {
-        "vless": 1000,
-        "vmess": 571,
-        "trojan": 294,
-        "shadowsocks": 379
+        "vless": 514,
+        "vmess": 1000,
+        "trojan": 13,
+        "shadowsocks": 314
     },
-    "russia_optimized": 360
+    "russia_optimized": 294
 }
